@@ -1,0 +1,4651 @@
+{
+  "version": 1,
+  "name": "Bộ chuẩn hóa TTS tiếng Việt mở rộng – 600+ quy tắc",
+  "description": "Từ điển tiếng Việt, teencode, viết tắt mạng xã hội, thuật ngữ video/TTS và cách đọc tách chữ cho viết tắt/từ tục. Mỗi quy tắc có thể bật/tắt trong giao diện.",
+  "rules": [
+    {
+      "pattern": "dcm|đcm|dcmm|đcmm|d\\.c\\.m|đ\\.c\\.m|d\\-c\\-m|đ\\-c\\-m|d_c_m|đ_c_m|d\\ c\\ m|đ\\ c\\ m|d!c!m|đ!c!m|d\\*cm|đ\\*cm|dcmn|đcmn|dcmnl|đcmnl",
+      "read": "đờ cờ mờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "dm|đm|d\\.m|đ\\.m|d\\-m|đ\\-m|d_m|đ_m|d\\ m|đ\\ m|d!m|đ!m",
+      "read": "đờ mờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "dmm|đmm|d\\.m\\.m|đ\\.m\\.m|d\\-m\\-m|đ\\-m\\-m|d\\ m\\ m|đ\\ m\\ m|dmmm|đmmm",
+      "read": "đờ mờ mờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "dkm|đkm|d\\.k\\.m|đ\\.k\\.m|d\\-k\\-m|đ\\-k\\-m|d\\ k\\ m|đ\\ k\\ m|d!k!m|đ!k!m",
+      "read": "đờ kờ mờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "dkmn|đkmn|dkmnl|đkmnl",
+      "read": "đờ kờ mờ nờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "vkl|v\\.k\\.l|v\\-k\\-l|v_k_l|v\\ k\\ l|v!k!l",
+      "read": "vờ vờ lờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "vl|v\\.l|v\\-l|v_l|v\\ l|v!l",
+      "read": "vờ lờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "vcl|v\\.c\\.l|v\\-c\\-l|v_c_l|v\\ c\\ l|v!c!l|vch",
+      "read": "vờ cờ lờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "vcc|v\\.c\\.c|v\\ c\\ c",
+      "read": "vờ cờ cờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "cl|c\\.l|c\\-l|c_l|c\\ l",
+      "read": "cờ lờ",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "cc|c\\.c|c\\-c|c_c|c\\ c",
+      "read": "cờ cờ",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "clm|clmm|clmmm",
+      "read": "cờ lờ mờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "clg|clgt|clgtv|clgtmn",
+      "read": "cờ lờ gờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "cmnr|cmnl|cmnlr",
+      "read": "cờ mờ nờ rờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "sml|smlvl|smlvcl",
+      "read": "sờ mờ lờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "djt|đjt|dit|địt|d!t|đ!t|d\\.i\\.t|đ\\.i\\.t|d\\-i\\-t|đ\\-i\\-t",
+      "read": "đờ i tờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "deo|đéo|d\\.e\\.o|đ\\.e\\.o|d\\-e\\-o|đ\\-e\\-o|d!e!o",
+      "read": "đờ e o",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "du|đụ|d\\.u|đ\\.u|d\\-u|đ\\-u",
+      "read": "đờ u",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "duma|đuma|đụma|du\\ ma|đụ\\ má|du\\.ma|đụ\\.má",
+      "read": "đờ u mờ á",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "ditme|địtme|dit\\.me|địt\\.mẹ|djtme|đjtme|d!tme",
+      "read": "đờ i tờ mờ e",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "ditma|địtma|djtma|đụ\\ má",
+      "read": "đờ i tờ mờ á",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "ditm|đitm|d!tm",
+      "read": "đờ i tờ mờ",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "cac|cặc|c\\.a\\.c|c\\-a\\-c",
+      "read": "cờ ă cờ",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "lon|lồn|l\\.o\\.n|l\\-o\\-n",
+      "read": "lờ ô nờ",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "cut|cứt|c\\.u\\.t|c\\-u\\-t",
+      "read": "cờ ư tờ",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "buoi|buồi|b\\.u\\.o\\.i|b\\-u\\-o\\-i",
+      "read": "bờ u ô i",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "di|đĩ",
+      "read": "đờ i",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "dk|đk",
+      "read": "đờ kờ",
+      "enabled": false,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "wth",
+      "read": "vê kép tê ét",
+      "enabled": true,
+      "note": "Đọc tách chữ cái cho viết tắt/từ tục; bật hoặc tắt tùy văn cảnh."
+    },
+    {
+      "pattern": "s[đd]{1,2}t",
+      "read": "số điện thoại",
+      "enabled": true,
+      "note": "Viết tắt số điện thoại."
+    },
+    {
+      "pattern": "k+o+|k0|hok|khum|khumg|hông|hong|hem",
+      "read": "không",
+      "enabled": true,
+      "note": "Cách viết thân mật; 'hem' tùy vùng miền."
+    },
+    {
+      "pattern": "k",
+      "read": "không",
+      "enabled": true,
+      "note": "Dạng rút gọn một chữ; có thể tắt nếu câu có ký hiệu K."
+    },
+    {
+      "pattern": "[đd]c|đc|dc",
+      "read": "được",
+      "enabled": true,
+      "note": "Viết tắt được."
+    },
+    {
+      "pattern": "vs",
+      "read": "với",
+      "enabled": true,
+      "note": "Viết tắt với."
+    },
+    {
+      "pattern": "mn|mng",
+      "read": "mọi người",
+      "enabled": true,
+      "note": "Mọi người."
+    },
+    {
+      "pattern": "ib|inbox",
+      "read": "nhắn tin riêng",
+      "enabled": true,
+      "note": "Inbox/nhắn tin riêng."
+    },
+    {
+      "pattern": "rep|reply|trl|tl",
+      "read": "trả lời",
+      "enabled": true,
+      "note": "Reply/trả lời."
+    },
+    {
+      "pattern": "tks|thx|thanks|thankyou",
+      "read": "cảm ơn",
+      "enabled": true,
+      "note": "Cảm ơn."
+    },
+    {
+      "pattern": "cx|cg",
+      "read": "cũng",
+      "enabled": true,
+      "note": "Cũng."
+    },
+    {
+      "pattern": "mik|mjk",
+      "read": "mình",
+      "enabled": true,
+      "note": "Biến thể teencode của mình."
+    },
+    {
+      "pattern": "j",
+      "read": "gì",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "z|dz|dzị|zậy",
+      "read": "vậy",
+      "enabled": true,
+      "note": "Cách viết thân mật của vậy; có thể tắt nếu dùng z như ký hiệu."
+    },
+    {
+      "pattern": "ntn|ntnào|nthế",
+      "read": "như thế nào",
+      "enabled": true,
+      "note": "Như thế nào."
+    },
+    {
+      "pattern": "trc|trcđó",
+      "read": "trước",
+      "enabled": true,
+      "note": "Trước."
+    },
+    {
+      "pattern": "nx",
+      "read": "nữa",
+      "enabled": true,
+      "note": "Nữa."
+    },
+    {
+      "pattern": "qá|qa",
+      "read": "quá",
+      "enabled": true,
+      "note": "Quá."
+    },
+    {
+      "pattern": "nhìu",
+      "read": "nhiều",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "saoz|saozậy",
+      "read": "sao vậy",
+      "enabled": true,
+      "note": "Cách hỏi thân mật."
+    },
+    {
+      "pattern": "kute",
+      "read": "dễ thương",
+      "enabled": true,
+      "note": "Việt hóa cute."
+    },
+    {
+      "pattern": "ns",
+      "read": "nói",
+      "enabled": false,
+      "note": "Có thể là nói hoặc ngôn sứ; tắt nếu không phù hợp."
+    },
+    {
+      "pattern": "nt",
+      "read": "nói thật",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nc",
+      "read": "nói chuyện",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "r",
+      "read": "rồi",
+      "enabled": false,
+      "note": "Một chữ, dễ nhầm với ký hiệu/đơn vị."
+    },
+    {
+      "pattern": "mk|mik",
+      "read": "mình",
+      "enabled": false,
+      "note": "MK cũng có thể là mật khẩu; mik đã có luật bật riêng."
+    },
+    {
+      "pattern": "bn",
+      "read": "bạn",
+      "enabled": false,
+      "note": "Có thể là bạn hoặc bao nhiêu."
+    },
+    {
+      "pattern": "bt",
+      "read": "biết",
+      "enabled": false,
+      "note": "Có thể là biết hoặc bình thường."
+    },
+    {
+      "pattern": "lm",
+      "read": "làm",
+      "enabled": false,
+      "note": "Có thể là làm hoặc lắm."
+    },
+    {
+      "pattern": "ck",
+      "read": "chồng",
+      "enabled": false,
+      "note": "Có thể là chồng hoặc chuyển khoản."
+    },
+    {
+      "pattern": "vk",
+      "read": "vợ",
+      "enabled": false,
+      "note": "Có thể là vợ hoặc viết tắt khác."
+    },
+    {
+      "pattern": "m",
+      "read": "mình",
+      "enabled": false,
+      "note": "Đại từ nhiều nghĩa; không tự động thay."
+    },
+    {
+      "pattern": "t",
+      "read": "tôi",
+      "enabled": false,
+      "note": "Đại từ nhiều nghĩa; không tự động thay."
+    },
+    {
+      "pattern": "v",
+      "read": "với",
+      "enabled": false,
+      "note": "Có thể là vậy/với và nhiều ký hiệu khác."
+    },
+    {
+      "pattern": "stt",
+      "read": "trạng thái hoặc bài đăng",
+      "enabled": false,
+      "note": "Tùy nền tảng và ngữ cảnh."
+    },
+    {
+      "pattern": "cap",
+      "read": "chú thích",
+      "enabled": false,
+      "note": "Có thể là caption, cap hoặc viết tắt khác."
+    },
+    {
+      "pattern": "tt",
+      "read": "TikTok hoặc tương tác",
+      "enabled": false,
+      "note": "Nhiều nghĩa; giữ nguyên mặc định."
+    },
+    {
+      "pattern": "ad|admin",
+      "read": "quản trị viên",
+      "enabled": true,
+      "note": "Quản trị viên trang/nhóm."
+    },
+    {
+      "pattern": "cmt",
+      "read": "bình luận",
+      "enabled": true,
+      "note": "Comment/bình luận."
+    },
+    {
+      "pattern": "avt|ava",
+      "read": "ảnh đại diện",
+      "enabled": true,
+      "note": "Avatar/ảnh đại diện."
+    },
+    {
+      "pattern": "acc",
+      "read": "tài khoản",
+      "enabled": true,
+      "note": "Account/tài khoản."
+    },
+    {
+      "pattern": "sdt",
+      "read": "số điện thoại",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "kb",
+      "read": "kết bạn",
+      "enabled": true,
+      "note": "Kết bạn."
+    },
+    {
+      "pattern": "add",
+      "read": "thêm bạn",
+      "enabled": true,
+      "note": "Add friend."
+    },
+    {
+      "pattern": "fl|follow",
+      "read": "theo dõi",
+      "enabled": true,
+      "note": "Follow/theo dõi."
+    },
+    {
+      "pattern": "unf|unfollow",
+      "read": "bỏ theo dõi",
+      "enabled": true,
+      "note": "Unfollow/bỏ theo dõi."
+    },
+    {
+      "pattern": "fb",
+      "read": "Facebook",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "ig|ins",
+      "read": "Instagram",
+      "enabled": true,
+      "note": "Tên nền tảng."
+    },
+    {
+      "pattern": "yt",
+      "read": "YouTube",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "fyp",
+      "read": "for you page",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "pov",
+      "read": "point of view",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "grwm",
+      "read": "get ready with me",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "mxh",
+      "read": "mạng xã hội",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "klq",
+      "read": "không liên quan",
+      "enabled": true,
+      "note": "Không liên quan."
+    },
+    {
+      "pattern": "qtqd|qtqđ",
+      "read": "quá trời quá đất",
+      "enabled": true,
+      "note": "Quá trời quá đất."
+    },
+    {
+      "pattern": "g9",
+      "read": "chúc ngủ ngon",
+      "enabled": true,
+      "note": "Good night."
+    },
+    {
+      "pattern": "fa|f\\.a\\.",
+      "read": "độc thân",
+      "enabled": true,
+      "note": "Forever alone."
+    },
+    {
+      "pattern": "bff",
+      "read": "bạn thân",
+      "enabled": true,
+      "note": "Best friends forever."
+    },
+    {
+      "pattern": "pr",
+      "read": "quảng bá",
+      "enabled": true,
+      "note": "Public relations/quảng bá."
+    },
+    {
+      "pattern": "sub",
+      "read": "subscription",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "rt",
+      "read": "đăng lại",
+      "enabled": true,
+      "note": "Retweet/repost."
+    },
+    {
+      "pattern": "pm",
+      "read": "tin nhắn riêng",
+      "enabled": true,
+      "note": "Private message."
+    },
+    {
+      "pattern": "in4|info",
+      "read": "thông tin",
+      "enabled": true,
+      "note": "Information."
+    },
+    {
+      "pattern": "đt|dt",
+      "read": "điện thoại",
+      "enabled": false,
+      "note": "DT còn có thể là địa danh/đơn vị; bật tùy nội dung."
+    },
+    {
+      "pattern": "btw",
+      "read": "by the way",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "omg",
+      "read": "oh my God",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "sr|sry",
+      "read": "xin lỗi",
+      "enabled": true,
+      "note": "Sorry."
+    },
+    {
+      "pattern": "kl",
+      "read": "kết luận",
+      "enabled": false,
+      "note": "Viết tắt phụ thuộc ngữ cảnh."
+    },
+    {
+      "pattern": "ib mn|ib mng",
+      "read": "nhắn tin cho mọi người",
+      "enabled": false,
+      "note": "Cụm từ; tắt nếu không đúng ngữ cảnh."
+    },
+    {
+      "pattern": ":\\)+|=\\)+|xD|XD",
+      "read": "cười",
+      "enabled": true,
+      "note": "Biểu cảm cười dạng ký tự."
+    },
+    {
+      "pattern": ":\\(\\(+|=\\(\\(+",
+      "read": "buồn",
+      "enabled": true,
+      "note": "Biểu cảm buồn dạng ký tự."
+    },
+    {
+      "pattern": "huhu",
+      "read": "hu hu",
+      "enabled": true,
+      "note": "Tiếng khóc/cảm xúc; giữ cách đọc gần âm."
+    },
+    {
+      "pattern": "haha|hahaha",
+      "read": "ha ha",
+      "enabled": true,
+      "note": "Tiếng cười."
+    },
+    {
+      "pattern": "oki|okie",
+      "read": "ô kê",
+      "enabled": true,
+      "note": "Cách viết thân mật của OK."
+    },
+    {
+      "pattern": "ok",
+      "read": "ô kê",
+      "enabled": false,
+      "note": "Từ tiếng Anh phổ biến; tùy giọng đọc."
+    },
+    {
+      "pattern": "kkk|kkkk+",
+      "read": "cười",
+      "enabled": false,
+      "note": "Có thể là tiếng cười hoặc chữ viết khác."
+    },
+    {
+      "pattern": "inb|inboxx",
+      "read": "nhắn tin riêng",
+      "enabled": true,
+      "note": "Biến thể của inbox."
+    },
+    {
+      "pattern": "nyc",
+      "read": "người yêu cũ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ny",
+      "read": "người yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cr",
+      "read": "crush",
+      "enabled": false,
+      "note": "Có thể là crush hoặc chữ viết tắt khác."
+    },
+    {
+      "pattern": "cfs",
+      "read": "tâm sự ẩn danh",
+      "enabled": true,
+      "note": "Confession trên trang cộng đồng."
+    },
+    {
+      "pattern": "kbt",
+      "read": "không biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "kbh",
+      "read": "không bao giờ",
+      "enabled": true,
+      "note": "Không bao giờ."
+    },
+    {
+      "pattern": "chx",
+      "read": "chưa",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đg|dg",
+      "read": "đang",
+      "enabled": false,
+      "note": "Có thể là đang hoặc dạng viết tắt khác."
+    },
+    {
+      "pattern": "ms",
+      "read": "Microsoft",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "thui|thoy",
+      "read": "thôi",
+      "enabled": true,
+      "note": "Cách viết thân mật của thôi."
+    },
+    {
+      "pattern": "ròi|zòi",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Cách viết thân mật của rồi."
+    },
+    {
+      "pattern": "qtam",
+      "read": "quan tâm",
+      "enabled": true,
+      "note": "Quan tâm."
+    },
+    {
+      "pattern": "qtr|qtrong",
+      "read": "quan trọng",
+      "enabled": false,
+      "note": "Có thể bị hiểu sai ngoài ngữ cảnh chat."
+    },
+    {
+      "pattern": "ae|a/e",
+      "read": "anh em",
+      "enabled": false,
+      "note": "Có thể là ký hiệu hoặc chữ viết tắt khác."
+    },
+    {
+      "pattern": "op",
+      "read": "original poster",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "irl",
+      "read": "in real life",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ama",
+      "read": "ask me anything",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dm|dms",
+      "read": "tin nhắn riêng",
+      "enabled": false,
+      "note": "Direct messages; có thể là nghĩa thô tục trong tiếng Việt."
+    },
+    {
+      "pattern": "ootd",
+      "read": "outfit of the day",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "gr",
+      "read": "group",
+      "enabled": false,
+      "note": "Có thể là group hoặc từ khác."
+    },
+    {
+      "pattern": "seeding",
+      "read": "gieo tương tác",
+      "enabled": false,
+      "note": "Thuật ngữ marketing; có thể giữ nguyên tiếng Anh."
+    },
+    {
+      "pattern": "flop",
+      "read": "không đạt tương tác",
+      "enabled": false,
+      "note": "Tiếng lóng nền tảng; giữ mặc định để tránh sửa sai."
+    },
+    {
+      "pattern": "check var",
+      "read": "kiểm tra thông tin",
+      "enabled": false,
+      "note": "Cụm từ đa nghĩa theo cộng đồng."
+    },
+    {
+      "pattern": "vjp|vip pro",
+      "read": "rất xịn",
+      "enabled": false,
+      "note": "Teencode/biến thể tùy cộng đồng."
+    },
+    {
+      "pattern": "idk",
+      "read": "I do not know",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "imo|imho",
+      "read": "theo ý kiến của tôi",
+      "enabled": true,
+      "note": "In my opinion / in my humble opinion."
+    },
+    {
+      "pattern": "tbh",
+      "read": "to be honest",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ngl",
+      "read": "not gonna lie",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "rn",
+      "read": "right now",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "lmk",
+      "read": "let me know",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "hmu",
+      "read": "hit me up",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "brb",
+      "read": "be right back",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "afk",
+      "read": "away from keyboard",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "icymi",
+      "read": "in case you missed it",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fomo",
+      "read": "fear of missing out",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fyi",
+      "read": "for your information",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "asap",
+      "read": "as soon as possible",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "np",
+      "read": "no problem",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "nvm",
+      "read": "never mind",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "wip",
+      "read": "work in progress",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "kol",
+      "read": "key opinion leader",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "koc",
+      "read": "key opinion consumer",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ugc",
+      "read": "user generated content",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ctv",
+      "read": "cộng tác viên",
+      "enabled": true,
+      "note": "Cộng tác viên."
+    },
+    {
+      "pattern": "bts",
+      "read": "behind the scenes",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "oomf",
+      "read": "one of my followers",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "mutuals",
+      "read": "những người theo dõi lẫn nhau",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội."
+    },
+    {
+      "pattern": "stan",
+      "read": "người hâm mộ cuồng nhiệt",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "atsm",
+      "read": "ảo tưởng sức mạnh",
+      "enabled": true,
+      "note": "Viết tắt tiếng lóng tiếng Việt."
+    },
+    {
+      "pattern": "ahbp",
+      "read": "anh hùng bàn phím",
+      "enabled": true,
+      "note": "Tiếng lóng chỉ người mạnh miệng trên mạng."
+    },
+    {
+      "pattern": "hppd",
+      "read": "chúc mừng sinh nhật",
+      "enabled": true,
+      "note": "Happy birthday."
+    },
+    {
+      "pattern": "vđ",
+      "read": "vấn đề",
+      "enabled": true,
+      "note": "Viết tắt theo âm đầu; chỉ bật khi dùng trong câu tiếng Việt."
+    },
+    {
+      "pattern": "sml",
+      "read": "sờ mờ lờ",
+      "enabled": true,
+      "note": "Viết tắt tiếng lóng, đọc tách chữ cái."
+    },
+    {
+      "pattern": "clg",
+      "read": "cờ lờ gờ",
+      "enabled": true,
+      "note": "Viết tắt thô tục, đọc tách chữ cái."
+    },
+    {
+      "pattern": "gato",
+      "read": "ghen ăn tức ở",
+      "enabled": false,
+      "note": "Có thể là từ viết tắt hoặc tên riêng."
+    },
+    {
+      "pattern": "cmnr",
+      "read": "cờ mờ nờ rờ",
+      "enabled": true,
+      "note": "Viết tắt tiếng lóng, đọc tách chữ cái."
+    },
+    {
+      "pattern": "lmao",
+      "read": "laughing my ass off",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "smh",
+      "read": "shaking my head",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fr",
+      "read": "thật đấy",
+      "enabled": true,
+      "note": "For real; nên bật trong văn cảnh chat."
+    },
+    {
+      "pattern": "ikr",
+      "read": "I know, right",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "iykyk",
+      "read": "if you know, you know",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "istg",
+      "read": "tôi thề",
+      "enabled": false,
+      "note": "I swear to God; cân nhắc sắc thái tôn giáo."
+    },
+    {
+      "pattern": "idc",
+      "read": "I do not care",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "omw",
+      "read": "on my way",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "wyd",
+      "read": "what are you doing",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "wbu",
+      "read": "what about you",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ttyl",
+      "read": "talk to you later",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tmi",
+      "read": "too much information",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "qrt",
+      "read": "quote repost",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "pfp",
+      "read": "profile picture",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tbf",
+      "read": "công bằng mà nói",
+      "enabled": true,
+      "note": "To be fair."
+    },
+    {
+      "pattern": "ofc",
+      "read": "tất nhiên",
+      "enabled": true,
+      "note": "Of course."
+    },
+    {
+      "pattern": "tbt",
+      "read": "throwback Thursday",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "psa",
+      "read": "public service announcement",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "cfbr",
+      "read": "comment for better reach",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "npc",
+      "read": "nhân vật không có suy nghĩ riêng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "flex",
+      "read": "khoe",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "delulu",
+      "read": "ảo tưởng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "rizz",
+      "read": "sức hút khi tán tỉnh",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "slay",
+      "read": "rất xuất sắc",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "ratio",
+      "read": "bài bị phản hồi tiêu cực nhiều hơn lượt thích",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "sus",
+      "read": "đáng ngờ",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "cringe",
+      "read": "gây ngượng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "lowkey",
+      "read": "một cách kín đáo",
+      "enabled": false,
+      "note": "Sắc thái tùy câu; thường nên giữ nguyên."
+    },
+    {
+      "pattern": "highkey",
+      "read": "một cách rõ ràng",
+      "enabled": false,
+      "note": "Sắc thái tùy câu; thường nên giữ nguyên."
+    },
+    {
+      "pattern": "goat",
+      "read": "vĩ đại nhất mọi thời",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "lol",
+      "read": "laughing out loud",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "wtf",
+      "read": "vê kép tê ép",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh, đọc tên chữ cái."
+    },
+    {
+      "pattern": "biet",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bít",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bit",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bik",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bjt",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bjk",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bít\\ r",
+      "read": "biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ko\\ bt",
+      "read": "không biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "k0\\ bt",
+      "read": "không biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "kh\\ bt",
+      "read": "không biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "khong\\ biet",
+      "read": "không biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "k\\ biet",
+      "read": "không biết",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chưa\\ z",
+      "read": "chưa",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chưa\\ d",
+      "read": "chưa",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chua",
+      "read": "chưa",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "rùi",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "roài",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ròi",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "r\\ oy",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ròy",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "òi",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ồi",
+      "read": "rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thui",
+      "read": "thôi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thoy",
+      "read": "thôi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thôy",
+      "read": "thôi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thôiii",
+      "read": "thôi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thik",
+      "read": "thích",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thjk",
+      "read": "thích",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thix",
+      "read": "thích",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thíchh",
+      "read": "thích",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mún",
+      "read": "muốn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "moun",
+      "read": "muốn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "muốnn",
+      "read": "muốn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "iu",
+      "read": "yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "iuu",
+      "read": "yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "iêu",
+      "read": "yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "yeu",
+      "read": "yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "yew",
+      "read": "yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nhìu\\ lắm",
+      "read": "nhiều",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đg",
+      "read": "đang",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dg",
+      "read": "đang",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đag",
+      "read": "đang",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đann",
+      "read": "đang",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hnay",
+      "read": "hôm nay",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "h\\.nay",
+      "read": "hôm nay",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hom\\ nay",
+      "read": "hôm nay",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hqa",
+      "read": "hôm qua",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hum\\ qua",
+      "read": "hôm qua",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hum\\ wa",
+      "read": "hôm qua",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hom\\ wa",
+      "read": "hôm qua",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ngmai",
+      "read": "ngày mai",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nmai",
+      "read": "ngày mai",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bh",
+      "read": "bây giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bi\\ h",
+      "read": "bây giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bi\\ giờ",
+      "read": "bây giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bjo",
+      "read": "bây giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bjờ",
+      "read": "bây giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bg",
+      "read": "bao giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "baoh",
+      "read": "bao giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bao\\ h",
+      "read": "bao giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ntn",
+      "read": "như thế nào",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ntnào",
+      "read": "như thế nào",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "như\\ nào",
+      "read": "như thế nào",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ts",
+      "read": "tại sao",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "t\\.sao",
+      "read": "tại sao",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tại\\ shao",
+      "read": "tại sao",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "zậy",
+      "read": "vậy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "zay",
+      "read": "vậy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dzay",
+      "read": "vậy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dzậy",
+      "read": "vậy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "vại",
+      "read": "vậy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thía",
+      "read": "thế",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thế\\ à",
+      "read": "thế",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thế\\ hả",
+      "read": "thế",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "giề",
+      "read": "gì",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "gì\\ z",
+      "read": "gì",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "gì\\ d",
+      "read": "gì",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nch",
+      "read": "nói chuyện",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nói\\ ch",
+      "read": "nói chuyện",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "noi\\ chuyen",
+      "read": "nói chuyện",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nchung",
+      "read": "nói chung",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ns\\ chung",
+      "read": "nói chung",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bth",
+      "read": "bình thường",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bthuong",
+      "read": "bình thường",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "btg",
+      "read": "bình thường",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bthg",
+      "read": "bình thường",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cũg",
+      "read": "cũng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cug",
+      "read": "cũng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cux",
+      "read": "cũng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cxg",
+      "read": "cũng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "zới",
+      "read": "với",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dzới",
+      "read": "với",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ngta",
+      "read": "người ta",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ngtao",
+      "read": "người ta",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ngừi",
+      "read": "người",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ng`,",
+      "read": "người",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mng",
+      "read": "mọi người",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mn\\ ơi",
+      "read": "mọi người",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đc",
+      "read": "được",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dc",
+      "read": "được",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đượccc",
+      "read": "được",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "khoc",
+      "read": "khóc",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "khóc\\ hic",
+      "read": "khóc",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bùn",
+      "read": "buồn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bùn\\ quá",
+      "read": "buồn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "vuii",
+      "read": "vui",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "vuizz",
+      "read": "vui",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đjp",
+      "read": "đẹp",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đệp",
+      "read": "đẹp",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đẹpp",
+      "read": "đẹp",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "xink",
+      "read": "xinh",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "xynh",
+      "read": "xinh",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "xinhh",
+      "read": "xinh",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dth",
+      "read": "dễ thương",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dễ\\ thươg",
+      "read": "dễ thương",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cute",
+      "read": "dễ thương",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đág\\ iu",
+      "read": "đáng yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đáng\\ iêu",
+      "read": "đáng yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "khủngg",
+      "read": "khủng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "khủng\\ qué",
+      "read": "khủng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "qá",
+      "read": "quá",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "qúa",
+      "read": "quá",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "wa",
+      "read": "quá",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "wá",
+      "read": "quá",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "lém",
+      "read": "lắm",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "lém\\ á",
+      "read": "lắm",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "lém\\ luôn",
+      "read": "lắm",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nhá",
+      "read": "nhé",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nhaaa",
+      "read": "nhé",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nhaa",
+      "read": "nha",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nhah",
+      "read": "nha",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "e\\ iu",
+      "read": "em",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "a\\ iu",
+      "read": "anh",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mik",
+      "read": "mình",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mjk",
+      "read": "mình",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mềnh",
+      "read": "mình",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tuii",
+      "read": "tôi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tui",
+      "read": "tôi",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bợn",
+      "read": "bạn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bẹn",
+      "read": "bạn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cj",
+      "read": "chị",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chj",
+      "read": "chị",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "a\\ ấy",
+      "read": "anh ấy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "a\\ ý",
+      "read": "anh ấy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "c\\ ấy",
+      "read": "cô ấy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "c\\ ý",
+      "read": "cô ấy",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ng\\ iu",
+      "read": "người yêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "crushh",
+      "read": "crush",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bestie",
+      "read": "bạn thân",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "besty",
+      "read": "bạn thân",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hen\\ ho",
+      "read": "hẹn hò",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hẹnho",
+      "read": "hẹn hò",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đi\\ chs",
+      "read": "đi chơi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đi\\ chơii",
+      "read": "đi chơi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ksao",
+      "read": "không sao",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "k\\ sao",
+      "read": "không sao",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ko\\ sao",
+      "read": "không sao",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "kco",
+      "read": "không có",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "k\\ có",
+      "read": "không có",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ko\\ có",
+      "read": "không có",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "có\\ ko",
+      "read": "có không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "có\\ k",
+      "read": "có không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "có\\ k0",
+      "read": "có không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đko",
+      "read": "đúng không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đúng\\ ko",
+      "read": "đúng không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đúng\\ k",
+      "read": "đúng không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dc\\ ko",
+      "read": "được không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đc\\ ko",
+      "read": "được không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "được\\ k",
+      "read": "được không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bnhiu",
+      "read": "bao nhiêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bao\\ nhieu",
+      "read": "bao nhiêu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mấy\\ h",
+      "read": "mấy giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mấy\\ h\\ rồi",
+      "read": "mấy giờ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cm",
+      "read": "chúc mừng",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chuc\\ mung",
+      "read": "chúc mừng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "sn",
+      "read": "sinh nhật",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "snhat",
+      "read": "sinh nhật",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cmsn",
+      "read": "chúc mừng sinh nhật",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chuc\\ mung\\ sinh\\ nhat",
+      "read": "chúc mừng sinh nhật",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "camon",
+      "read": "cảm ơn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cmon",
+      "read": "cảm ơn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cảmơn",
+      "read": "cảm ơn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "cám\\ ơn",
+      "read": "cảm ơn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "xl",
+      "read": "xin lỗi",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "xinloi",
+      "read": "xin lỗi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "sory",
+      "read": "xin lỗi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "sorryy",
+      "read": "xin lỗi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tmb",
+      "read": "tạm biệt",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tạm\\ biet",
+      "read": "tạm biệt",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bye\\ bye",
+      "read": "tạm biệt",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bb\\ nha",
+      "read": "tạm biệt nhé",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "pp\\ nha",
+      "read": "tạm biệt nhé",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dy",
+      "read": "đồng ý",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đ\\ ý",
+      "read": "đồng ý",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "kdy",
+      "read": "không đồng ý",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ko\\ đồng\\ ý",
+      "read": "không đồng ý",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thật\\ hk",
+      "read": "thật không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thật\\ hông",
+      "read": "thật không",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hìnhu",
+      "read": "hình như",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "hinh\\ nhu",
+      "read": "hình như",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ch\\ hạn",
+      "read": "chẳng hạn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chẳnghạn",
+      "read": "chẳng hạn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "vd",
+      "read": "ví dụ",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ví\\ dụ\\ như",
+      "read": "ví dụ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nói\\ thậtt",
+      "read": "nói thật",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nói\\ dói",
+      "read": "nói dối",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "noi\\ doi",
+      "read": "nói dối",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tnhiên",
+      "read": "tự nhiên",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tuhien",
+      "read": "tự nhiên",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "blâu",
+      "read": "bao lâu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bao\\ lâu\\ r",
+      "read": "bao lâu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "1\\ chút",
+      "read": "một chút",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "1chut",
+      "read": "một chút",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "1\\ tí",
+      "read": "một tí",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "1ti",
+      "read": "một tí",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mth",
+      "read": "mọi thứ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mọi\\ th",
+      "read": "mọi thứ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "troi\\ oi",
+      "read": "trời ơi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tr\\ ơi",
+      "read": "trời ơi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "chời\\ ơi",
+      "read": "trời ơi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ôi\\ dồi",
+      "read": "ôi trời",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ui\\ trời",
+      "read": "ôi trời",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "k\\ thể",
+      "read": "không thể",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ko\\ thể",
+      "read": "không thể",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "khum\\ thể",
+      "read": "không thể",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đr",
+      "read": "đúng rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dung\\ roi",
+      "read": "đúng rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đúng\\ r",
+      "read": "đúng rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "srồi",
+      "read": "sai rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "sai\\ r",
+      "read": "sai rồi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đợi\\ tí",
+      "read": "chờ chút",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đợi\\ xíu",
+      "read": "chờ chút",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "1\\ mik",
+      "read": "một mình",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "1\\ mình",
+      "read": "một mình",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bgồm",
+      "read": "bao gồm",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "qt",
+      "read": "quan trọng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "quan\\ trọng",
+      "read": "quan trọng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "slg",
+      "read": "số lượng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "soluong",
+      "read": "số lượng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ttin",
+      "read": "thông tin",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "thongtin",
+      "read": "thông tin",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đc\\ chỉ",
+      "read": "địa chỉ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đchi",
+      "read": "địa chỉ",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "sđt",
+      "read": "số điện thoại",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tkhoan",
+      "read": "tài khoản",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "t\\.khoan",
+      "read": "tài khoản",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "mkhau",
+      "read": "mật khẩu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "matkhau",
+      "read": "mật khẩu",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "đn",
+      "read": "đăng nhập",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dangnhap",
+      "read": "đăng nhập",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dx",
+      "read": "đăng xuất",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "dangxuat",
+      "read": "đăng xuất",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bluan",
+      "read": "bình luận",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "binhluan",
+      "read": "bình luận",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "bđăng",
+      "read": "bài đăng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "post\\ bài",
+      "read": "bài đăng",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ava",
+      "read": "ảnh đại diện",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "avt",
+      "read": "ảnh đại diện",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tnhan",
+      "read": "tin nhắn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tin\\ nh",
+      "read": "tin nhắn",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ntin",
+      "read": "nhắn tin",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "nhắn\\ tn",
+      "read": "nhắn tin",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ib\\ riêng",
+      "read": "nhắn tin riêng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "ib\\ riêng\\ nha",
+      "read": "nhắn tin riêng",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tl",
+      "read": "trả lời",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "traloi",
+      "read": "trả lời",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tdoi",
+      "read": "theo dõi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "theodoi",
+      "read": "theo dõi",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "tym",
+      "read": "lượt thích",
+      "enabled": true,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "like",
+      "read": "lượt thích",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "view",
+      "read": "lượt xem",
+      "enabled": false,
+      "note": "Teencode/viết tắt tiếng Việt; kiểm tra theo văn cảnh."
+    },
+    {
+      "pattern": "afaik",
+      "read": "as far as I know",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "imo",
+      "read": "in my opinion",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "imho",
+      "read": "in my humble opinion",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fwiw",
+      "read": "for what it is worth",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "cya",
+      "read": "see you later",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "c\\ u\\ soon",
+      "read": "see you soon",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "gl",
+      "read": "good luck",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "gg",
+      "read": "good game",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "wp",
+      "read": "well played",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "hbu",
+      "read": "how about you",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tldr",
+      "read": "too long; did not read",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "rofl",
+      "read": "rolling on the floor laughing",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "brt",
+      "read": "be right there",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dw",
+      "read": "do not worry",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ty",
+      "read": "thank you",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tysm",
+      "read": "thank you so much",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "yw",
+      "read": "you are welcome",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ily",
+      "read": "I love you",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "imy",
+      "read": "I miss you",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "gm",
+      "read": "good morning",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "gn",
+      "read": "good night",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "hbd",
+      "read": "happy birthday",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "congrats",
+      "read": "congratulations",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "pls",
+      "read": "please",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "plz",
+      "read": "please",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "bcuz",
+      "read": "because",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "cuz",
+      "read": "because",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "abt",
+      "read": "about",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ppl",
+      "read": "people",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "msg",
+      "read": "message",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "msgs",
+      "read": "messages",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dm",
+      "read": "direct message",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dms",
+      "read": "direct messages",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "faq",
+      "read": "frequently asked questions",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "diy",
+      "read": "do it yourself",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "crm",
+      "read": "customer relationship management",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "seo",
+      "read": "search engine optimization",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "sem",
+      "read": "search engine marketing",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "cta",
+      "read": "call to action",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "roi",
+      "read": "return on investment",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "b2b",
+      "read": "business to business",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "b2c",
+      "read": "business to consumer",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "faqs",
+      "read": "frequently asked questions",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tnc",
+      "read": "terms and conditions",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "eta",
+      "read": "estimated time of arrival",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "diml",
+      "read": "day in my life",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dnt",
+      "read": "do not try this at home",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "oc",
+      "read": "original content",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ui",
+      "read": "user interface",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ux",
+      "read": "user experience",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "api",
+      "read": "application programming interface",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "faq\\.",
+      "read": "frequently asked question",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ver",
+      "read": "version",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "vs\\.",
+      "read": "versus",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "approx",
+      "read": "approximately",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "info",
+      "read": "information",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "no\\.",
+      "read": "number",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dept",
+      "read": "department",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "appt",
+      "read": "appointment",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ref",
+      "read": "reference",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "doc",
+      "read": "document",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "docs",
+      "read": "documents",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "admin",
+      "read": "administrator",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "mod",
+      "read": "moderator",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "subs",
+      "read": "subscriber",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "notif",
+      "read": "notification",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "notifs",
+      "read": "notifications",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ss",
+      "read": "screenshot",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "screens",
+      "read": "screenshots",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dm\\ me",
+      "read": "directly",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "msg\\ me",
+      "read": "message me",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fbk",
+      "read": "follow back",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fff",
+      "read": "follow for follow",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "lfl",
+      "read": "like for like",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "sfs",
+      "read": "share for share",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "nsfw",
+      "read": "not safe for work",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "sfw",
+      "read": "safe for work",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "dnd",
+      "read": "do not disturb",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tbc",
+      "read": "to be continued",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "poc",
+      "read": "proof of concept",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "fu",
+      "read": "frequently used",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "hu",
+      "read": "heads up",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "kit",
+      "read": "keep in touch",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "ltns",
+      "read": "long time no see",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "afa",
+      "read": "as far as",
+      "enabled": true,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "bty",
+      "read": "by the way",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "tg",
+      "read": "thank goodness",
+      "enabled": false,
+      "note": "Viết tắt tiếng Anh/mạng xã hội; có thể tắt nếu là tên riêng hoặc nghĩa khác."
+    },
+    {
+      "pattern": "flexing",
+      "read": "khoe khoang",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "viral",
+      "read": "được chú ý bất ngờ",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "internet\\ famous",
+      "read": "nổi tiếng trên mạng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "trend",
+      "read": "xu hướng",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "trending",
+      "read": "theo xu hướng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "đu\\ trend",
+      "read": "bắt xu hướng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "viral\\ content",
+      "read": "nội dung lan truyền",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "hot\\ trend",
+      "read": "chủ đề đang thịnh hành",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "content\\ creator",
+      "read": "người sáng tạo nội dung",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "creator",
+      "read": "nhà sáng tạo",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "influencer",
+      "read": "người có sức ảnh hưởng",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "viewer",
+      "read": "người xem",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "follower",
+      "read": "người theo dõi",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "subscriber",
+      "read": "người đăng ký",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "engagement",
+      "read": "tương tác",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "reach",
+      "read": "lượt tiếp cận",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "impression",
+      "read": "lượt hiển thị",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "ctr",
+      "read": "tỷ lệ nhấp",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "conversion\\ rate",
+      "read": "tỷ lệ chuyển đổi",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "landing\\ page",
+      "read": "trang đích",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "user\\ generated\\ content",
+      "read": "nội dung do người dùng tạo",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "branded\\ content",
+      "read": "nội dung do thương hiệu tạo",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "ad\\ content",
+      "read": "nội dung quảng cáo",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "paid\\ ads",
+      "read": "quảng cáo trả phí",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "organic\\ ads",
+      "read": "quảng cáo tự nhiên",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "target\\ audience",
+      "read": "đối tượng mục tiêu",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "lead",
+      "read": "khách hàng tiềm năng",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "call\\ to\\ action",
+      "read": "lời kêu gọi hành động",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "search\\ engine\\ optimization",
+      "read": "tối ưu công cụ tìm kiếm",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "optimize",
+      "read": "tối ưu hóa",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "analytics",
+      "read": "phân tích dữ liệu",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "preview",
+      "read": "bản xem trước",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "draft",
+      "read": "bản nháp",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "repost",
+      "read": "đăng lại",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "reshare",
+      "read": "chia sẻ lại",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "pinned\\ comment",
+      "read": "bình luận ghim",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "top\\ comment",
+      "read": "bình luận nổi bật",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "user\\ post",
+      "read": "nội dung do người dùng đăng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "original\\ post",
+      "read": "nội dung gốc",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "post",
+      "read": "bài đăng",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "comment",
+      "read": "bình luận",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "reply",
+      "read": "trả lời",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "direct\\ message",
+      "read": "tin nhắn riêng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "profile\\ picture",
+      "read": "ảnh đại diện",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "bio",
+      "read": "tiểu sử",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "link\\ in\\ bio",
+      "read": "liên kết trong tiểu sử",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "for\\ you\\ page",
+      "read": "trang dành cho bạn",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "trending\\ sound",
+      "read": "xu hướng âm thanh",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "original\\ sound",
+      "read": "âm thanh gốc",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "short\\ video",
+      "read": "video ngắn",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "short\\ form\\ content",
+      "read": "nội dung dạng ngắn",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "long\\ form\\ content",
+      "read": "nội dung dạng dài",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "behind\\ the\\ scenes",
+      "read": "video hậu trường",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "behind\\ scenes",
+      "read": "hậu trường",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "day\\ in\\ the\\ life",
+      "read": "một ngày trong cuộc sống",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "challenge",
+      "read": "thử thách",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "meme",
+      "read": "trò đùa trên mạng",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "memes",
+      "read": "ảnh chế",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "meme\\ template",
+      "read": "mẫu meme",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "viral\\ quote",
+      "read": "câu nói viral",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "duet",
+      "read": "bắt chước",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "stitch",
+      "read": "ghép video",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "livestream",
+      "read": "phát trực tiếp",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "live\\ stream",
+      "read": "buổi phát trực tiếp",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "live\\ viewers",
+      "read": "người xem trực tiếp",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "live\\ gifts",
+      "read": "quà tặng trực tiếp",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "chat\\ room",
+      "read": "phòng trò chuyện",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "live\\ room",
+      "read": "phòng phát trực tiếp",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "moderator",
+      "read": "người điều hành",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "administrator",
+      "read": "quản trị viên",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "alt\\ account",
+      "read": "tài khoản phụ",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "main\\ account",
+      "read": "tài khoản chính",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "fake\\ account",
+      "read": "tài khoản giả",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "bot\\ account",
+      "read": "tài khoản ảo",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "locked\\ account",
+      "read": "tài khoản bị khóa",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "verified",
+      "read": "xác minh",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "verification\\ badge",
+      "read": "dấu xác minh",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "badge",
+      "read": "huy hiệu",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "fake\\ news",
+      "read": "tin giả",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "misinformation",
+      "read": "thông tin sai lệch",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "controversial\\ content",
+      "read": "nội dung gây tranh cãi",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "drama",
+      "read": "tranh cãi trên mạng",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "expose",
+      "read": "bóc phốt",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "feedback",
+      "read": "phản hồi",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "review",
+      "read": "đánh giá",
+      "enabled": false,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "positive\\ review",
+      "read": "đánh giá tích cực",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "negative\\ review",
+      "read": "đánh giá tiêu cực",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "customer\\ feedback",
+      "read": "phản hồi của khách hàng",
+      "enabled": true,
+      "note": "Thuật ngữ mạng xã hội; giữ nguyên/tắt nếu dùng như tên riêng hoặc từ chuyên môn."
+    },
+    {
+      "pattern": "ai",
+      "read": "trí tuệ nhân tạo",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "gen\\ ai",
+      "read": "trí tuệ nhân tạo tạo sinh",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "llm",
+      "read": "mô hình ngôn ngữ lớn",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "nlp",
+      "read": "xử lý ngôn ngữ tự nhiên",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "tts",
+      "read": "chuyển văn bản thành giọng nói",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "asr",
+      "read": "nhận dạng giọng nói",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "ocr",
+      "read": "nhận dạng ký tự quang học",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "generator",
+      "read": "trình tạo",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "model",
+      "read": "mô hình",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "data",
+      "read": "dữ liệu",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "dataset",
+      "read": "tập dữ liệu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "machine\\ learning",
+      "read": "học máy",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "deep\\ learning",
+      "read": "học sâu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "neural\\ network",
+      "read": "mạng nơ ron",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "voiceover",
+      "read": "giọng đọc",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "narration",
+      "read": "thuyết minh",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "dubbing",
+      "read": "lồng tiếng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "lip\\ sync",
+      "read": "đồng bộ khẩu hình",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "sync",
+      "read": "đồng bộ",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "fps",
+      "read": "tốc độ khung hình",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "frame",
+      "read": "khung hình",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "resolution",
+      "read": "độ phân giải",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "aspect\\ ratio",
+      "read": "tỷ lệ khung hình",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "vertical\\ video",
+      "read": "màn hình dọc",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "horizontal\\ video",
+      "read": "màn hình ngang",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "format",
+      "read": "định dạng",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "encoding",
+      "read": "mã hóa",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "decoding",
+      "read": "giải mã",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "encoder",
+      "read": "bộ mã hóa",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "decoder",
+      "read": "bộ giải mã",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "audio",
+      "read": "âm thanh",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "image",
+      "read": "hình ảnh",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "vid",
+      "read": "video",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "mp4",
+      "read": "định dạng mp4",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "mp3",
+      "read": "định dạng mp3",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "wav",
+      "read": "định dạng wav",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "webm",
+      "read": "định dạng webm",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "mov",
+      "read": "định dạng mov",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "mkv",
+      "read": "định dạng mkv",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "h\\.264",
+      "read": "h264",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "h\\.265",
+      "read": "h265",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "aac",
+      "read": "a a c",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "bps",
+      "read": "bit trên giây",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "bitrate",
+      "read": "tốc độ bit",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "sample\\ rate",
+      "read": "tần số lấy mẫu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "volume",
+      "read": "âm lượng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "denoise",
+      "read": "giảm nhiễu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "noise\\ reduction",
+      "read": "khử tiếng ồn",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "audio\\ normalization",
+      "read": "cân bằng âm thanh",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "loudness\\ normalization",
+      "read": "chuẩn hóa âm lượng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "peak",
+      "read": "đỉnh âm thanh",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "lufs",
+      "read": "mức âm thanh trung bình",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "reference\\ audio",
+      "read": "bản tham chiếu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "reference\\ voice",
+      "read": "giọng tham chiếu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "voice\\ cloning",
+      "read": "nhân bản giọng nói",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "voice\\ synthesis",
+      "read": "tạo giọng nói",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "synthetic\\ voice",
+      "read": "giọng nói tổng hợp",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "voice\\ sample",
+      "read": "mẫu giọng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "speaking\\ rate",
+      "read": "tốc độ đọc",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "pitch",
+      "read": "cao độ",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "intonation",
+      "read": "ngữ điệu",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "pause",
+      "read": "ngắt nghỉ",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "timestamp",
+      "read": "dấu thời gian",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "subtitle",
+      "read": "phụ đề",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "closed\\ captions",
+      "read": "phụ đề đồng bộ",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "transcript",
+      "read": "bản chép lời",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "speech\\ to\\ text",
+      "read": "chuyển lời nói thành văn bản",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "text\\ to\\ speech",
+      "read": "chuyển văn bản thành giọng nói",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "render",
+      "read": "bản dựng",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "rendering",
+      "read": "kết xuất",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "video\\ editing",
+      "read": "dựng video",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "video\\ editor",
+      "read": "biên tập video",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "card\\ rendering",
+      "read": "dựng thẻ",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "transition",
+      "read": "hiệu ứng chuyển cảnh",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "overlay",
+      "read": "lớp phủ",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "layer",
+      "read": "lớp",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "font",
+      "read": "phông chữ",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "template",
+      "read": "mẫu thiết kế",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "thumbnail",
+      "read": "ảnh thu nhỏ",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "background",
+      "read": "hình nền",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "foreground",
+      "read": "tiền cảnh",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "export",
+      "read": "xuất tệp",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "import",
+      "read": "nhập tệp",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "download",
+      "read": "tải xuống",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "upload",
+      "read": "tải lên",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "cache",
+      "read": "bộ nhớ đệm",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "hardware\\ acceleration",
+      "read": "tăng tốc phần cứng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "gpu",
+      "read": "bộ xử lý đồ họa",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "cpu",
+      "read": "bộ xử lý trung tâm",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "ram",
+      "read": "bộ nhớ truy cập ngẫu nhiên",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "ssd",
+      "read": "ổ đĩa thể rắn",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "os",
+      "read": "hệ điều hành",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "user\\ interface",
+      "read": "giao diện người dùng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "user\\ experience",
+      "read": "trải nghiệm người dùng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "web\\ app",
+      "read": "ứng dụng web",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "application\\ programming\\ interface",
+      "read": "giao diện lập trình ứng dụng",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "source\\ code",
+      "read": "mã nguồn",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "bug",
+      "read": "lỗi chương trình",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "debug",
+      "read": "sửa lỗi",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "update",
+      "read": "bản cập nhật",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "version",
+      "read": "phiên bản",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "settings",
+      "read": "cài đặt",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "config",
+      "read": "cấu hình",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "option",
+      "read": "tùy chọn",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "workflow",
+      "read": "quy trình",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "automation",
+      "read": "tự động hóa",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "progress",
+      "read": "tiến độ",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "completed",
+      "read": "hoàn thành",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "processing",
+      "read": "đang xử lý",
+      "enabled": true,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "failed",
+      "read": "thất bại",
+      "enabled": false,
+      "note": "Thuật ngữ kỹ thuật; nên bật theo nội dung dự án video/TTS."
+    },
+    {
+      "pattern": "ig",
+      "read": "Instagram",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "ins",
+      "read": "Instagram",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "tiktok",
+      "read": "TikTok",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "tik\\ tok",
+      "read": "TikTok",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "threads",
+      "read": "Threads",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "youtube",
+      "read": "YouTube",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "twitter\\ x",
+      "read": "X",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "zalo",
+      "read": "Zalo",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "tele",
+      "read": "Telegram",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "disc",
+      "read": "Discord",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "mess",
+      "read": "Messenger",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "wa\\ app",
+      "read": "WhatsApp",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "reddit",
+      "read": "Reddit",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "pin",
+      "read": "Pinterest",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "linkedin",
+      "read": "LinkedIn",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "capcut",
+      "read": "CapCut",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "canva",
+      "read": "Canva",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "ggl",
+      "read": "Google",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "chrome",
+      "read": "Chrome",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "win",
+      "read": "Windows",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "and",
+      "read": "Android",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "ip",
+      "read": "iPhone",
+      "enabled": false,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "open\\ ai",
+      "read": "OpenAI",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "chat\\ gpt",
+      "read": "ChatGPT",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    },
+    {
+      "pattern": "vie\\ neu",
+      "read": "VieNeu",
+      "enabled": true,
+      "note": "Tên nền tảng/thương hiệu; có thể tắt nếu là từ thông thường."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Vietnamese local image OCR. Models are downloaded on first OCR use and cached locally.
+rapidocr>=3.10,<4.0
+onnxruntime>=1.20
+Pillow>=10

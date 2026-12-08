@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "profiles": [
+    {
+      "id": "adam-top-top-local-a",
+      "name": "Adam Tốp Tốp – Local A",
+      "filename": "adam_top_top_local_a.wav",
+      "duration_seconds": 8.0,
+      "source_duration_seconds": 8.0,
+      "reference_start_seconds": 0.0,
+      "speech_activity": 1.0,
+      "denoise": false,
+      "created_at": "2026-11-25T15:03:47.964856+00:00"
+    }
+  ]
+}

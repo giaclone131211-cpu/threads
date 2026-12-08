@@ -1,0 +1,22 @@
+{
+  "tts_provider": "local",
+  "tts_voice": "clone:adam-top-top-local-a",
+  "tts_prosody_preset": "expressive",
+  "video_title": "",
+  "video_brand_text": "THREADS DESK",
+  "video_scene_label_template": "{type} {current}/{total}",
+  "video_frame_rate": 30,
+  "video_quality": "balanced",
+  "video_card_scale": 100,
+  "video_card_x": 0,
+  "video_card_y": 0,
+  "video_card_radius": 16,
+  "video_caption_size": 54,
+  "video_caption_y": 220,
+  "video_caption_opacity": 78,
+  "video_show_scene_label": false,
+  "cards_blur_default": false,
+  "karaoke_auto_align": true,
+  "editor_timeline_zoom": 100,
+  "video_image_duration": 4
+}
